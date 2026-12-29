@@ -12,7 +12,7 @@ class Client(commands.Bot): #declaring Bot class
 
         try:  #if the bot is running, try to run the next line of code
             synced = await self.tree.sync() #sync the slash commands
-            print(f"[{len(synced)} number oif commands are ready]") #prints in the TERMINAL a message that indicates how many slash commands have been synced (if they're available or not)
+            print(f"[{len(synced)} number of commands are ready]") #prints in the TERMINAL a message that indicates how many slash commands have been synced (if they're available or not)
 
         except Exception as e: #if the bot cant run, print the next line of code
             print(f"[bot didnt work because: ]", e) #print a message saying bot didnt work, also prints the error msg in the TERMINAL
